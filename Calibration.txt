@@ -1,3 +1,3 @@
-Bacdor,Cercap,Dromel,Luccup,Anogam -251.7
-Bacdor,Cercap,Dromel,Luccup -93.4
-Bacdor,Cercap -58.3
+Bacdor,Cercap,Dromel,Luccup,Anogam  -251.7
+Bacdor,Cercap,Dromel,Luccup  -93.4
+Bacdor,Cercap  -58.3
